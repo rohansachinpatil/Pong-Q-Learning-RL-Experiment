@@ -1,8 +1,8 @@
 # Pong Q-Learning RL Experiment
 
-### "Building Reinforcement Learning from Scratch Without Gymnasium, Stable-Baselines or Deep Learning Frameworks."
+### Learn tabular Q-learning by training a Pong agent from scratch, without Gymnasium or deep-learning frameworks.
 
-LIVE : [https://pong-q-learning-rl-experiment-91lb8g6b6.vercel.app/](https://pong-q-learning-rl-experiment.vercel.app/)
+LIVE : [https://pong-q-learning-rl-experiment.vercel.app/](https://pong-q-learning-rl-experiment.vercel.app/)
 
 ---
 
