@@ -2,7 +2,7 @@
 
 ### Learn tabular Q-learning by training a Pong agent from scratch, without Gymnasium or deep-learning frameworks.
 
-LIVE : [https://pong-q-learning-rl-experiment.vercel.app/](https://pong-q-learning-rl-experiment.vercel.app/)
+**Live demo:** [Play the Q-learning Pong experiment](https://pong-q-learning-rl-experiment.vercel.app/)
 
 ---
 
